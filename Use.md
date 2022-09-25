@@ -7,7 +7,7 @@ Usage: learning_focus [--help] [--correction CORRECTION] [--device DEVICE] [--de
 Learning Focus command line arguments.
 
 Optional arguments:
-  --help              Show this help message and exit.
+  --help                  Show this help message and exit.
   --correction CORRECTION Correction threshold (Between 0 and 1) of error face measurement. (Default: 0.05)
   --device DEVICE         Device ID of the camera using. (Default: 0)
   --debug                 Enable debug mode. (Default: Disable)
