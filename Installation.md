@@ -1,4 +1,4 @@
-**目前，本程序稳定支持 Windows 系统，理论上其它平台也支持。**
+**目前，本程序仅支持 Windows 系统。**
 
 从 [Releases](https://github.com/class-tools/Learning-Focus/releases) 下载对应您计算机操作系统架构的 `.zip` 压缩文件，若没有对应文件，请参考 [构建](./Build)。
 
